@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #fffaf4;
+  color: #333;
+}
+
+header {
+  background-image: url("gaming-controller-in-trending-color-palette-with-generative-ai-photo.jpeg");
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+header h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+nav {
+  background-color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #444;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #e27d60;
+}
+
+section {
+  padding: 3rem 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  color: #e27d60;
+  margin-bottom: 1rem;
+}
+
+.about p,
+.mission p {
+  text-align: center;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  background-color: #222;
+  color: white;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+}

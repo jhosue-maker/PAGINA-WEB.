@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Diseño Gráfico</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        
+        header {
+            position: relative;
+            display: flex;
+            justify-content: flex-end; 
+            align-items: center;
+            padding: 20px 50px;
+            height: 100px;
+        }
+
+        header h1 {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 48px;
+            color: #222;
+            white-space: nowrap; 
+        }
+
+        header img {
+            height: 90px;
+            z-index: 1;
+        }
+
+        .service-items {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .service-item {
+            text-align: center;
+            width: 30%;
+            min-width: 250px;
+        }
+
+        .service-item img {
+            border-radius: 15px;
+            margin-top: 15px;
+        }
+        
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .app-item {
+            text-align: center;
+        }
+
+        .app-image {
+            border-radius: 15px;
+            border: 2px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Diseño Gráfico</h1>
+        <img src="argentina.png" alt="Logo Institucional" />
+    </header>
+
+    <section id="nosotros">
+        <h3>¿Qué es el diseño gráfico, y para qué sirve?</h3>
+        <p>
+            El diseño gráfico es una disciplina que se encarga de combinar texto e imágenes con el objetivo de transmitir un mensaje visual claro y atractivo. Se utiliza predominantemente
+            en el marketing y la comunicación corporativa, aplicándose en el diseño de páginas web, en el empaque de productos, en la creación de carteles comerciales, entre otros.
+            Asimismo, para los consumidores, la importancia del diseño gráfico es indiscutible. Se ha demostrado que, si los usuarios reciben información a través de contenido visual, retienen aproximadamente un 65 % de esta información pasados tres días. En cambio, si el contenido no es visual, el consumidor apenas recuerda un 10 %. Esta diferencia significativa resalta por qué las empresas deben considerar el diseño gráfico como una parte integral de sus estrategias de marketing.
+            
+            El diseño gráfico no solo se trata de hacer que algo se vea bonito; es una herramienta poderosa que comunica, influye y persuade. En el contexto peruano, donde la diversidad
+            cultural y la riqueza visual son parte esencial de la identidad, el diseño gráfico se convierte en un vehículo para conectar con los consumidores de manera más efectiva y memorable.
+        </p>
+    </section>
+
+    <main>
+        <section id="servicios">
+            <h3>Servicios más usados</h3>
+            <div class="service-items">
+                <div class="service-item">
+                    <h4>Corel Draw</h4>
+                    <p> Es una solución de software de diseño gráfico profesional para Windows, Mac y Web. Dispones de posibilidades ilimitadas en lo que puedes crear con esta solución completa de aplicaciones de diseño para ilustración vectorial, diseño de páginas, edición de fotografías, tipografía y mucho más.</p>
+                    <img src="corel_esdcdgs2023ml_coreldraw_graphics_suite_2023_1690378540_1774922.jpg" width="150" alt="Logo de Corel Draw" />
+                </div>
+                <div class="service-item">
+                    <h4>Canva</h4>
+                    <p>Es una herramienta de diseño gráfico que se caracteriza por proveer cientos de plantillas para que puedas crear tus diseños sin tener conocimientos en el área. Su interfaz es muy intuitiva y fácil de usar, lo que la convierte en una de las herramientas más usadas en el marketing digital.</p>
+                    <img src="Canva.webp" width="150" alt="Logo de Canva" />
+                </div>
+                <div class="service-item">
+                    <h4>Photoshop</h4>
+                    <p>Esta herramienta profesional de edición digital se usa principalmente por fotógrafos y diseñadores para retocar imágenes y editar videos, crear mapas de bits y GIFs, y hacer diseños e ilustraciones. También se pueden modificar colores y añadir filtros, efectos, textos, figuras y formas.</p>
+                    <img src="Adobe_Photoshop_CC_icon.svg.png" width="150" alt="Logo de Photoshop" />
+                </div>
+            </div>
+        </section>
+
+        <section id="otros-apps">
+            <h3>Otras apps de diseño gráfico</h3>
+            <div class="portfolio-grid">
+                <div class="app-item">
+                    <img src="unnamed.png" alt="Microsoft Paint" width="230" height="230" class="app-image" />
+                    <a href="https://www.microsoft.com/es-es/windows/paint" target="_blank">Microsoft Paint</a>
+                </div>
+                <div class="app-item">
+                    <img src="adobe-illustrator-icon.avif" alt="Adobe Illustrator" width="230" height="230" class="app-image" />
+                    <a href="https://www.adobe.com/products/illustrator.html" target="_blank">Adobe Illustrator</a>
+                </div>
+                <div class="app-item">
+                    <img src="Google_Sketchup_23504.webp" alt="Google Sketchup" width="230" height="230" class="app-image" />
+                    <a href="https://www.sketchup.com/" target="_blank">Google Sketchup</a>
+                </div>
+                <div class="app-item">
+                    <img src="images.jpg" alt="Irfanview" width="230" height="230" class="app-image" />
+                    <a href="https://www.irfanview.com/" target="_blank">Irfanview</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios">
+            <h3>QUIERES UNA ASESORIA PARA APRENDER DISEÑO GRAFICO?... CONTACTANOS!</h3>
+            <blockquote>
+                SOMOS EL INSTITUTO ARGENTINA, CREAMOS JOVENES EMPRENDEDORES Y LIDERES PREPARADOS PARA EL FUTURO QUE ELLOS MISMO DECIDEN CREAR.
+            </blockquote>
+            <blockquote>
+                “TANTO COMO DISEÑO GRAFICO, REDES, CREACIÓN DE PAGINAS WEB.... TODO ESO APRENDERAS, TE ESPERAMOS!
+            </blockquote>
+        </section>
+    </main>
+
+    <footer style="background-color: #f4f4f4; padding: 40px 20px; text-align: center; border-top: 1px solid #ddd;">
+        <div style="max-width: 1000px; margin: auto;">
+            <p style="margin: 0; font-size: 16px; color: #555;">&copy; 2025 Instituto Argentina. Todos los derechos reservados.</p>
+            <div style="margin: 15px 0;">
+                <img src="argentina.png" alt="Logo 1" style="height: 40px; margin: 0 10px;" />
+                <img src="WhatsApp.svg.png" alt="Logo 2" style="height: 40px; margin: 0 10px;" />
+            </div>
+            <p style="margin: 5px 0 0; font-size: 14px; color: #888;">
+                Diseñado con pasión por el alumno Jhosue Telles | <a href="#contacto" style="color: #007acc; text-decoration: none;">Contáctame  al 932 450 184</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
